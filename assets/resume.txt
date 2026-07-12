@@ -1,0 +1,95 @@
+======================================================================
+ISMALEBBE MOHAMED KAMIL
+Aspiring Software Developer | Web Developer
+======================================================================
+Email: mohamedkamil.dev@gmail.com
+Phone: +94 77 134 5867
+LinkedIn: linkedin.com/in/mkamil-dev/ (Profile: linkedin.com/in/mohamedkamil)
+Location: Sri Lanka
+
+----------------------------------------------------------------------
+PROFILE
+----------------------------------------------------------------------
+Software Engineering undergraduate and self-driven web developer with 
+hands-on experience building functional websites through my own startup, 
+IMK Web & Technologies, alongside a strong data and systems background 
+from professional data entry work. Proficient in web development 
+fundamentals, Microsoft Excel, Google Workspace, and AI-assisted 
+development tools. Comfortable working independently, following 
+structured workflows, and delivering accurate results under deadline. 
+Seeking to apply development and problem-solving skills in an IT or 
+web development role.
+
+----------------------------------------------------------------------
+CORE SKILLS
+----------------------------------------------------------------------
+* Web Development (HTML, CSS, JavaScript)
+* Python (Basic)
+* Database Design
+* Data Entry & Accuracy
+* Microsoft Excel (Pivot Tables, Dashboards)
+* Google Workspace
+* AI Tools (ChatGPT, NotebookLM)
+* SOP Execution & Quality Checking
+* Canva
+* Remote Collaboration
+
+----------------------------------------------------------------------
+PROJECTS
+----------------------------------------------------------------------
+Founder & Developer — IMK Web & Technologies | 2024 - Present
+* Founded a web development venture and delivered 2 client websites 
+  for retail stores, handling design, build, and deployment end-to-end.
+* Managed client requirements, responsive design, and post-launch 
+  support independently.
+
+Blood Bank Management System — Academic Project
+* Built a web-based system for donor registration, inventory tracking, 
+  and request management, applying structured database design and 
+  workflow logic.
+
+Sales Dashboard — Microsoft Excel
+* Built an interactive sales tracker using pivot tables, slicers, 
+  and charts to monitor performance, demonstrating data structuring 
+  and visualization skills.
+
+Data Visualisation Report — Google Data Studio
+* Designed a visual insights report for clear, structured data 
+  presentation.
+
+----------------------------------------------------------------------
+WORK EXPERIENCE
+----------------------------------------------------------------------
+Data Entry Operator — Virtual Vital | Nov 2022 - Mar 2023
+* Formatted and maintained digital documentation and datasets for 
+  software development projects, ensuring accuracy and consistency 
+  across records.
+* Managed and organised project files across multiple systems, verified 
+  data integrity, and prepared structured files for system integration 
+  under strict SOPs.
+* Completed all tasks independently in a fully remote setup, 
+  demonstrating strong self-management and time discipline.
+
+----------------------------------------------------------------------
+EDUCATION
+----------------------------------------------------------------------
+* Bachelor of Software Engineering (Hons.)
+  The Open University of Sri Lanka | Apr 2023 - Present
+* Dual Advanced Diploma – English & IT
+  Stanford College of Higher Education | Apr 2024 - Oct 2024
+* G.C.E. Advanced Level
+  Zahira National College | Jan 2017 - Aug 2019
+
+----------------------------------------------------------------------
+CERTIFICATIONS
+----------------------------------------------------------------------
+* Dual Advanced Program (Diploma in English & IT)
+* Marketing Psychology Workshop
+* Youth Entrepreneurship Seminar Participant
+
+----------------------------------------------------------------------
+LANGUAGES
+----------------------------------------------------------------------
+* English
+* Tamil
+======================================================================
